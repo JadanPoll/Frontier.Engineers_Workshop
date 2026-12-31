@@ -1,0 +1,2 @@
+Lightburn for laser cutting
+Lot of people know of OrcaSlicer, then there is of course Bambu Studio.
