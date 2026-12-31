@@ -1,2 +1,5 @@
 Lightburn for laser cutting
 Lot of people know of OrcaSlicer, then there is of course Bambu Studio.
+
+
+The most valuable thing would be to have a "tips.json" for each one so we really can learn a lot of interesting stuff and useful insights.
