@@ -1,4 +1,4 @@
-# Geometry Compiler
+# Engineers Workshop
 
 A browser engineering workspace for practicing mechanical CAD and PCB design on an iPad or desktop. The solid CAD and PCB engines are reusable independently of the interface.
 
